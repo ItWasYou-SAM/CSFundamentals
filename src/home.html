@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CS Fundamentals</title>
+<meta name="description" content="Hand-drawn playbooks for core computer science subjects: every concept explained, sketched as a diagram, and backed by code whose output was actually run.">
+<meta property="og:title" content="CS Fundamentals">
+<meta property="og:description" content="Hand-drawn playbooks for core CS subjects. Every concept explained, sketched and run.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6965db">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400;600;700;800&family=Nunito:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="/" aria-label="CS Fundamentals home"><span class="brand-mark" aria-hidden="true">CS</span><span class="brand-name">CS Fundamentals</span></a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#subjects">Subjects</a>
+      <a href="#how">How it works</a>
+      <a href="{{github}}" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Hand-drawn playbooks · B.Tech CSE core subjects</p>
+        <h1>Computer science, <span class="mark">sketched</span> and run.</h1>
+        <p class="lead">Each subject is one long, friendly page. Every syllabus concept is explained in plain words, drawn as a diagram, and backed by code whose output was really produced. Start with Data Science &amp; Visualization; more subjects are on the way.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="/data-science-visualization/">Open the DSV Playbook <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#subjects">Browse subjects</a>
+        </div>
+      </div>
+      <figure class="hero-art">{{svg:concept_map}}</figure>
+    </div>
+  </section>
+
+  <section class="band" id="subjects" aria-labelledby="subjects-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="subjects-h">Subjects</h2>
+        <p>One playbook is live. The rest are planned, in roughly this order.</p>
+      </div>
+      <div class="grid">
+        <article class="card featured">
+          <div class="card-art">{{svg:icon_dsv}}</div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill live">Live</span><span class="course">BCSE1563 · 3 credits</span></div>
+            <h3><a class="card-link" href="/data-science-visualization/">Data Science &amp; Visualization</a></h3>
+            <p>From what a data scientist does to simple linear regression: sampling, statistics and probability, NumPy, pandas, cleaning, wrangling, matplotlib and seaborn, time series. Worked on the Kaggle Supermart dataset and the Campus Café practical.</p>
+            <ul class="facts">
+              <li><b>{{n_topics}}</b> syllabus topics</li>
+              <li><b>{{n_diagrams}}</b> hand-drawn diagrams</li>
+              <li><b>{{n_cells}}</b> code cells</li>
+              <li><b>{{n_charts}}</b> real charts</li>
+            </ul>
+            <span class="btn primary fake">Open playbook <span aria-hidden="true">→</span></span>
+          </div>
+        </article>
+{{planned_cards}}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="how-h">How a playbook works</h2>
+        <p>Every concept gets the same five blocks, so you always know where to look.</p>
+      </div>
+      <figure class="wide-art"><div class="scroll-x">{{svg:how_it_works}}</div></figure>
+      <div class="pillars">
+        <div class="pillar"><h3>Explained like a senior would</h3><p>Short, plain sentences: what the idea is, why it matters, and the mistake almost everyone makes the first time.</p></div>
+        <div class="pillar"><h3>Drawn, not described</h3><p>Mechanisms are sketched: how <code>groupby</code> splits rows, how a merge matches keys, where a box plot's whiskers stop.</p></div>
+        <div class="pillar"><h3>Run, not pasted</h3><p>The whole playbook executes top to bottom as one notebook on each rebuild, so every output matches the code above it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="peek-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="peek-h">A peek inside</h2>
+        <p>Straight from the Data Science &amp; Visualization playbook.</p>
+      </div>
+      <div class="peek-grid">
+        <figure class="peek">
+          <div class="scroll-x">{{peek_svg}}</div>
+          <figcaption>§14 · groupby in three steps: split, apply, combine</figcaption>
+        </figure>
+        <figure class="peek">
+          <img src="/data-science-visualization/img/ts_season.png" alt="Bar chart of average Supermart sales for each calendar month, with September, November and December about twice the mid-year level." loading="lazy" width="980" height="420">
+          <figcaption>§15 · seasonality in 9,994 Supermart orders</figcaption>
+        </figure>
+      </div>
+      <p class="peek-cta"><a class="btn primary" href="/data-science-visualization/">Read the full playbook <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><span class="brand-mark small" aria-hidden="true">CS</span> CS Fundamentals: free study playbooks for core computer science.</p>
+    <p class="muted">Outputs are generated by running the code. Datasets: Supermart Grocery Sales (Kaggle, CC0) and the Campus Café practical data. <a href="{{github}}" rel="noopener">Source on GitHub</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
